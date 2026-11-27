@@ -1,0 +1,2 @@
+Hello! This is my sample text file.
+I am testing file handling in Python.

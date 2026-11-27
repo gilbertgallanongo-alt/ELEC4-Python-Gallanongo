@@ -25,6 +25,29 @@ def divide_numbers():
     finally:
         print("Division process finished.")
 
+def open_text_file():
+    print("\n========== OPEN TEXT FILE ==========")
+
+    filename = input("Enter file name: ").strip()
+
+    try:
+        # Subukan buksan yung file.
+        with open(filename, "r", encoding="utf-8") as file:
+            content = file.read()
+
+    except FileNotFoundError:
+        print("Error: File not found.")
+
+    except PermissionError:
+        print("Error: You don't have permission to open this file.")
+
+    else:
+        print("\nFile content:")
+        print(content)
+
+    finally:
+        print("File reading process finished.")
+
 def main():
     while True:
         print("\n========== SAFE MENU PROGRAM ==========")
@@ -39,7 +62,7 @@ def main():
             divide_numbers()
 
         elif choice == "2":
-            print("File reading will be added in the next commit.")
+            open_text_file()
 
         elif choice == "3":
             print("Exiting program...")
