@@ -1,4 +1,3 @@
-
 # Full Name: GALLANONGO, GILBERT B.
 # Section: IV-BSIT B
 # Course: ELEC 4 - Python Programming
