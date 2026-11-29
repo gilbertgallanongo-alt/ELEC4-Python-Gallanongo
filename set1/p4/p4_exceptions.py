@@ -41,6 +41,12 @@ def open_text_file():
     except PermissionError:
         print("Error: You don't have permission to open this file.")
 
+    except UnicodeError:
+        print("Error: Please choose a UTF-8 text file.")
+
+    except (OSError, ValueError):
+        print("Error: Cannot open this path as a text file.")
+
     else:
         print("\nFile content:")
         print(content)
