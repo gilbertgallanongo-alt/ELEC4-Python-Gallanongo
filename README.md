@@ -79,3 +79,46 @@ Then enter `sample.txt` when asked for a file name. File names are resolved rela
 ## Files
 
 Each activity contains its source files and a screenshots folder. The sample text file for P4 is in set1/p4/. Python caches, virtual environments, .env, and OS junk files are excluded by .gitignore.
+
+## Set 2 Activities
+
+Submission branch: `set-2`
+
+| Activity | Folder | Description |
+| --- | --- | --- |
+| P5 | [File System](set2/p5/) | Persistent student records |
+| P6 | [Recursion](set2/p6/) | Four recursive functions |
+| P7 | [Classes](set2/p7/) | Student, Subject, and Section objects |
+| P8 | [Inheritance](set2/p8/) | Inheritance and polymorphism |
+
+### Run P5
+
+```sh
+python set2/p5/p5_file_system.py
+```
+
+![P5](set2/p5/screenshots/01-saved-inputted_records.png)
+
+### Run P6
+
+```sh
+python set2/p6/p6_recursion.py
+```
+
+![P6](set2/p6/screenshots/02-fibonacci.png)
+
+### Run P7
+
+```sh
+python set2/p7/p7_classes.py
+```
+
+![P7](set2/p7/screenshots/03-section.png)
+
+### Run P8
+
+```sh
+python set2/p8/p8_inheritance.py
+```
+
+![P8](set2/p8/screenshots/01-polymorphism.png)
