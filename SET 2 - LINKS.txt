@@ -1,0 +1,8 @@
+SET 2 - LINKS
+
+Full name: GALLANONGO, GILBERT B.
+Section: IV-BSIT B
+Course: ELEC 4 - Python Programming
+Submission branch: set-2
+Repository: https://github.com/gilbertgallanongo-alt/ELEC4-Python-Gallanongo
+Pull request (main <- set-2): https://github.com/gilbertgallanongo-alt/ELEC4-Python-Gallanongo/pull/5
